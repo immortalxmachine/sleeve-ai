@@ -1,0 +1,18 @@
+{
+  "title": "SLEEVE AI",
+  "tagline": "Garment sleeve-type classifier (cap / dolman / kimono), built in collaboration with a NIFT student",
+  "category": "AI/ML",
+  "highlights": [
+    "Built in collaboration with a student from NIFT (National Institute of Fashion Technology).",
+    "Classifies garment photos as cap, dolman or kimono sleeves via a FastAPI backend and React UI, with a browsable prediction history.",
+    "Local DINOv2-base + logistic-regression ONNX model scored 13/13 on held-out images vs 11/13 for the hosted Roboflow model.",
+    "Trained on the project dataset plus 466 licence-filtered Fashionpedia crops; 16 backend tests pass."
+  ],
+  "metrics": [
+    { "label": "Held-out accuracy", "value": "13/13" },
+    { "label": "Hosted baseline", "value": "11/13" },
+    { "label": "Backend tests", "value": "16" }
+  ],
+  "featured": true,
+  "order": 2
+}

@@ -1,5 +1,7 @@
 # SLEEVE AI
 
+> Built in collaboration with a student from **NIFT (National Institute of Fashion Technology)**.
+
 Garment sleeve classification web app. Upload a garment photo, and a secure FastAPI backend classifies it as
 **cap**, **dolman** or **kimono**, with a probability for every class. Every prediction is stored in a browsable history.
 
@@ -167,3 +169,9 @@ Windows 10/11 x64, offline, with no GPU. The bundled `.env` uses the local model
 
 The same `.bat` also works in this developer copy: it falls back to `backend\.venv`, and the backend serves
 `frontend/dist` whenever that folder exists.
+
+## Credits
+
+SLEEVE AI was built in collaboration with a student from NIFT (National Institute of Fashion Technology).
+Fashionpedia crops are used under their individual licences (CC BY, CC BY-SA, public domain, Unsplash, Pexels,
+freestocks, Burst); see [training/README.md](training/README.md). No images are stored in this repository.
